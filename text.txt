@@ -1,0 +1,2 @@
+vless://49882640-5877-4f73-a49e-86e209d080a9@sffrddo5rybf.hosted-in.iranray.online:2052?security=none&allowInsecure=0&encryption=none&type=httpupgrade#Shadow config
+vless://e3c68e9e-5bf3-4e4b-abac-806053baa43a@77.110.124.100:80?security=none&allowInsecure=0&encryption=none&type=tcp&headerType=none#Shadow config🩷
